@@ -20,6 +20,9 @@ Canvas already has its own grade computations, but it helps to have a second opi
 
 These are the subjects from my own term. Check them against your syllabus.
 
+## Tips
+Read my [Term 1 tips](guides/term1-tips.md).
+
 ## Notes
 - This is an unofficial student project, not affiliated with DLSU. Always follow your syllabus and your professor.
 - Your data is saved only in your browser. Use **Setup > Copy backup** and keep a copy.
