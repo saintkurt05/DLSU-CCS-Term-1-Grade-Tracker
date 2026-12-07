@@ -1,0 +1,348 @@
+{
+ "term": {
+  "id": "template-term1",
+  "label": "Term 1 (template)",
+  "courses": [
+   {
+    "id": "ccprog1",
+    "code": "CCPROG1",
+    "name": "Logic Formulation and Introductory Programming",
+    "units": 3,
+    "cats": [
+     {
+      "id": "ca",
+      "name": "Class Activities",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "ho",
+      "name": "2 Hands-on Exams",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "mp",
+      "name": "Machine Project",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "mid",
+      "name": "Midterm Exam",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "fin",
+      "name": "Final Exam",
+      "method": "points",
+      "note": ""
+     }
+    ],
+    "variants": [
+     {
+      "id": "std",
+      "label": "Syllabus weights",
+      "w": {
+       "ca": 20,
+       "ho": 20,
+       "mp": 20,
+       "mid": 20,
+       "fin": 20
+      }
+     }
+    ],
+    "variant": "std",
+    "scale": [
+     {
+      "gpa": 4,
+      "min": 94
+     },
+     {
+      "gpa": 3.5,
+      "min": 89
+     },
+     {
+      "gpa": 3,
+      "min": 83
+     },
+     {
+      "gpa": 2.5,
+      "min": 78
+     },
+     {
+      "gpa": 2,
+      "min": 72
+     },
+     {
+      "gpa": 1.5,
+      "min": 66
+     },
+     {
+      "gpa": 1,
+      "min": 60
+     }
+    ],
+    "scaleKnown": true,
+    "scaleNote": "Cut-offs from the Term 1 AY 2026-2027 syllabus. Check yours.",
+    "passing": "You need at least 60% to pass.",
+    "src": "Term 1 AY 2026-2027 syllabus",
+    "official": null,
+    "estimate": null,
+    "flags": [
+     "Unofficial template. Check the weights, scale and counting method (total points or average) against your own syllabus and Canvas."
+    ]
+   },
+   {
+    "id": "mth101a",
+    "code": "MTH101A",
+    "name": "Foundation Course in Mathematics",
+    "units": 5,
+    "cats": [
+     {
+      "id": "quiz",
+      "name": "Average of Quizzes",
+      "method": "mean",
+      "note": ""
+     },
+     {
+      "id": "asg",
+      "name": "Assignments / Seatwork / ALEKS Exercises",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "mid",
+      "name": "Midterm Exam",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "fin",
+      "name": "Final Exam",
+      "method": "mean",
+      "note": ""
+     }
+    ],
+    "variants": [
+     {
+      "id": "std",
+      "label": "Syllabus weights",
+      "w": {
+       "quiz": 40,
+       "asg": 10,
+       "mid": 25,
+       "fin": 25
+      }
+     },
+     {
+      "id": "miss1",
+      "label": "One missed quiz",
+      "w": {
+       "quiz": 30,
+       "asg": 10,
+       "mid": 30,
+       "fin": 30
+      }
+     }
+    ],
+    "variant": "std",
+    "scale": [
+     {
+      "gpa": 4,
+      "min": 95
+     },
+     {
+      "gpa": 3.5,
+      "min": 89
+     },
+     {
+      "gpa": 3,
+      "min": 83
+     },
+     {
+      "gpa": 2.5,
+      "min": 78
+     },
+     {
+      "gpa": 2,
+      "min": 72
+     },
+     {
+      "gpa": 1.5,
+      "min": 66
+     },
+     {
+      "gpa": 1,
+      "min": 60
+     }
+    ],
+    "scaleKnown": true,
+    "scaleNote": "Cut-offs from the Term 1 AY 2026-2027 syllabus. Check yours.",
+    "passing": "Below 60% is 0.0.",
+    "src": "Term 1 AY 2026-2027 syllabus",
+    "official": null,
+    "estimate": null,
+    "flags": [
+     "Unofficial template. Check the weights, scale and counting method (total points or average) against your own syllabus and Canvas."
+    ]
+   },
+   {
+    "id": "ccicomp",
+    "code": "CCICOMP",
+    "name": "Introduction to Computing",
+    "units": 3,
+    "cats": [
+     {
+      "id": "lab",
+      "name": "Laboratory Activities, Reports, and Problem Sets",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "tp",
+      "name": "Term Project (Individual Score)",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "mid",
+      "name": "Midterm Exam",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "fin",
+      "name": "Final Exam",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "cp",
+      "name": "Class Participation (SW, SQs, Assignments)",
+      "method": "points",
+      "note": ""
+     }
+    ],
+    "variants": [
+     {
+      "id": "std",
+      "label": "Syllabus weights",
+      "w": {
+       "lab": 40,
+       "tp": 15,
+       "mid": 20,
+       "fin": 15,
+       "cp": 10
+      }
+     }
+    ],
+    "variant": "std",
+    "scale": [
+     {
+      "gpa": 4,
+      "min": 97
+     },
+     {
+      "gpa": 3.5,
+      "min": 93
+     },
+     {
+      "gpa": 3,
+      "min": 89
+     },
+     {
+      "gpa": 2.5,
+      "min": 85
+     },
+     {
+      "gpa": 2,
+      "min": 80
+     },
+     {
+      "gpa": 1.5,
+      "min": 75
+     },
+     {
+      "gpa": 1,
+      "min": 70
+     }
+    ],
+    "scaleKnown": true,
+    "scaleNote": "Cut-offs from the Term 1 AY 2026-2027 syllabus. Check yours.",
+    "passing": "You need 70% to pass.",
+    "src": "Term 1 AY 2026-2027 syllabus",
+    "official": null,
+    "estimate": null,
+    "flags": [
+     "Unofficial template. Check the weights, scale and counting method (total points or average) against your own syllabus and Canvas."
+    ]
+   },
+   {
+    "id": "geartap",
+    "code": "GEARTAP",
+    "name": "Art Appreciation",
+    "units": 3,
+    "cats": [
+     {
+      "id": "rp",
+      "name": "Research project proposal and components",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "sae",
+      "name": "Self-assessment essay",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "cr",
+      "name": "Creative responses, seatwork, homework",
+      "method": "mean",
+      "note": ""
+     },
+     {
+      "id": "cgd",
+      "name": "Creative Group Discussion",
+      "method": "points",
+      "note": ""
+     },
+     {
+      "id": "cp",
+      "name": "Class Participation",
+      "method": "points",
+      "note": ""
+     }
+    ],
+    "variants": [
+     {
+      "id": "std",
+      "label": "Syllabus weights",
+      "w": {
+       "rp": 30,
+       "sae": 25,
+       "cr": 20,
+       "cgd": 15,
+       "cp": 10
+      }
+     }
+    ],
+    "variant": "std",
+    "scale": [],
+    "scaleKnown": false,
+    "scaleNote": "No percentage-to-grade table in the syllabus used. Add one if your teacher gives it.",
+    "passing": "",
+    "src": "Term 1 AY 2026-2027 syllabus",
+    "official": null,
+    "estimate": null,
+    "flags": [
+     "Unofficial template. Check the weights, scale and counting method (total points or average) against your own syllabus and Canvas."
+    ]
+   }
+  ],
+  "items": [],
+  "updated": ""
+ }
+}

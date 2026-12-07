@@ -13,6 +13,13 @@ Canvas already has its own grade computations, but it helps to have a second opi
 5. Add your assessments and scores.
 6. Optional: add your scholarship retention grades in **Setup**.
 
+## Use the Term 1 template (optional)
+1. Download `templates/term1-blank.json` and open it in a text editor.
+2. Copy everything.
+3. In the app, go to **Setup > Restore from backup**, paste, and click **Restore**.
+
+These are the subjects from my own term. Check them against your syllabus.
+
 ## Notes
 - This is an unofficial student project, not affiliated with DLSU. Always follow your syllabus and your professor.
 - Your data is saved only in your browser. Use **Setup > Copy backup** and keep a copy.
