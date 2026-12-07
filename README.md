@@ -1,4 +1,4 @@
-# Term 1 CCS Grade Tracker (DLSU)
+# DLSU CCS Term 1 Grade Tracker and Guide
 
 This was a last-minute project for myself to keep track of my grades, since I have retention grades for multiple scholarships.
 
